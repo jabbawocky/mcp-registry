@@ -13,5 +13,5 @@ about:
 source:
   project: https://github.com/modelcontextprotocol/servers
   branch: main
-  commit: b1e1eb1a55847e0dcf78deb8ee821e2e46150a47
+  commit: 25e5f3a6e8fb0435dde559607146a2b417a79c63
   directory: src/fetch
